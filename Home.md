@@ -1,4 +1,4 @@
-Welcome to the fa18-projet1 wiki!
+#Welcome to the fa18-projet1 wiki!
 
 The contributors are :
 - Tiphanie Cas
